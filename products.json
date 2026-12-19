@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "AeroBeat Wireless Headphones",
+    "category": "Electronics",
+    "price": 2499,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "name": "PulseFit Smart Watch",
+    "category": "Electronics",
+    "price": 3999,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "name": "EchoMini Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 1799,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 4,
+    "name": "ProType Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 4599,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 5,
+    "name": "UrbanStride Running Sneakers",
+    "category": "Fashion",
+    "price": 2999,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Classic Indigo Denim Jacket",
+    "category": "Fashion",
+    "price": 2299,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Breeze Cotton Crewneck T-Shirt",
+    "category": "Fashion",
+    "price": 699,
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Nordic Ceramic Coffee Mug Set",
+    "category": "Home & Living",
+    "price": 899,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Lumina Minimalist Desk Lamp",
+    "category": "Home & Living",
+    "price": 1499,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Botanica Terracotta Planter",
+    "category": "Home & Living",
+    "price": 599,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Voyager Canvas Backpack",
+    "category": "Accessories",
+    "price": 1899,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Solstice Polarized Sunglasses",
+    "category": "Accessories",
+    "price": 1199,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Heritage Leather Bifold Wallet",
+    "category": "Accessories",
+    "price": 999,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80"
+  }
+]
